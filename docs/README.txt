@@ -1,12 +1,19 @@
-# Person 4 deliverables
 
-This folder contains:
-- `department_triad_motif_z_scores.png`: the completed grouped bar chart.
-- `plot_motifs.py`: Python script to regenerate the chart from the project's existing CSV files.
-- `T7_T8_findings.md`: interpretation of the results.
 
-To use the script, copy `plot_motifs.py` into the project's `src/` folder and run it from the project root with:
+# Person 4 Deliverables
+
+This folder contains documentation for the final project deliverables.
+
+- `T4_HAND_WORKED_EXAMPLE.md`: Hand-worked example of directed triad classification.
+- `T7_T8_findings.md`: Grouped bar chart explanation and interpretation of results.
+
+The grouped bar chart is saved at:
+`output/department_triad_motif_z_scores.png`
+
+The chart can be regenerated from the project root using:
+
 `python src/plot_motifs.py`
 
-Install the two dependencies if needed:
+Install the required dependencies if needed:
+
 `pip install pandas matplotlib`

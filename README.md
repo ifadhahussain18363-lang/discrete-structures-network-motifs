@@ -35,6 +35,22 @@ The project uses the **Email-Eu-core dataset**, containing email communication c
 - Identify motifs, anti-motifs, and statistically insignificant patterns.
 - Compare communication structures between the two departments.
 
+## Project Parameters
+
+| Parameter | Value |
+|---|---:|
+| R | 9685 |
+| Selected pair index | 185 |
+| Department A | 8 |
+| Department B | 37 |
+| Number of randomized networks | 33 |
+| Swap multiplier | 6 |
+| Random seed | 9685 |
+
+Swap attempts per randomized network:
+- Department A: 134 × 6 = 804
+- Department B: 99 × 6 = 594
+
 ---
 
 ## 🧠 Methodology
@@ -174,8 +190,7 @@ discrete-structures-network-motifs/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/discrete-structures-network-motifs.git
-```
+git clone https://github.com/ifadhahussain18363-lang/discrete-structures-network-motifs.git
 
 ### 2. Navigate to the Project Directory
 
@@ -349,6 +364,15 @@ This project was developed as part of an academic project on **Discrete Structur
 2. **Fathima Haseefa**
 3. **Shazneen Ossen**
 4. **Reema Rizwan**
+
+### Individual Contributions
+
+| Member | Tasks | Contribution |
+|---|---|---|
+| Shazneen Ossen | T1–T2 | Dataset cleaning, department ranking, parameter selection, and subgraph extraction. |
+| Ifadha Hussain | T3–T4 | Directed triad classification and counting for both selected departments. |
+| Reema Rizwan | T5–T6 | Degree-preserving network randomization and Z-score calculation. |
+| Fathima Haseefa | T7–T8 | Grouped bar chart generation and interpretation of results. |
 
 ---
 

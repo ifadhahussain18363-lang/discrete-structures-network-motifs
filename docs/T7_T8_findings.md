@@ -14,13 +14,7 @@ The chart is saved as `output/department_triad_motif_z_scores.png`.
 
 ## T8: Findings and interpretation
 
-Both departments have the same two motif classes: **Class 8** and **Class 13**. This means these two three-person communication structures occur more often than expected under the degree-preserving randomized-network comparison in both departments.
-
-Both departments also share three anti-motif classes: **Classes 1, 2, and 10**. These structures occur less often than expected in both departments.
-
-Department A (ID 8) has additional anti-motifs in **Classes 6, 7, and 12**. Department B (ID 37) has additional anti-motifs in **Classes 4 and 5**. The remaining classes are neither motifs nor anti-motifs for the relevant department.
-
-Overall, the two departments show some similarities because they share motif classes 8 and 13 and anti-motif classes 1, 2, and 10. However, their additional anti-motif classes differ, suggesting that some smaller-group email communication patterns are not equally common in the two departments. These results describe patterns in the observed email network; they do not by themselves explain why employees communicate this way.
+Both departments have the same two motif classes, Classes 8 and 13, indicating that these three-person communication structures occur more frequently than expected in the degree-preserving randomized networks. They also share three anti-motif classes, Classes 1, 2 and 10, which occur less frequently than expected. However, Department A (ID 8) has additional anti-motifs in Classes 6, 7 and 12, whereas Department B (ID 37) has additional anti-motifs in Classes 4 and 5. This suggests that although the two departments share some communication patterns, they also differ in the frequency of certain smaller-group email communication structures. These results describe patterns in the observed email network and do not, by themselves, explain why employees communicate this way.
 
 ## Classification details from the supplied result files
 
