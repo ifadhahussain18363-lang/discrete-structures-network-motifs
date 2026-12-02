@@ -360,10 +360,10 @@ The results provide a structural perspective on email communication patterns wit
 
 This project was developed as part of an academic project on **Discrete Structures and Network Analysis**.
 
-1. **Ifadha Hussain**
-2. **Fathima Haseefa**
-3. **Shazneen Ossen**
-4. **Reema Rizwan**
+1. **Ifadha Hussain** - **25i-3203**
+2. **Fathima Haseefa** - **25i-2223**
+3. **Shazneen Ossen** - **25i-1055**
+4. **Reema Rizwan** - **25i-3204**
 
 ### Individual Contributions
 
