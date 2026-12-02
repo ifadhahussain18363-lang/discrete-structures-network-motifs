@@ -28,7 +28,7 @@ ax.axhline(0, linewidth=0.8)
 
 ax.set_xlabel("Triad Class")
 ax.set_ylabel("Z-score")
-ax.set_title("Triad Motif Z-scores: Department 8 vs Department 37")
+ax.set_title(     "Triad Motif Z-scores: Department 8 vs Department 37 (R = 9685)" )
 ax.set_xticks(x)
 ax.set_xticklabels([str(i) for i in x])
 ax.grid(axis="y", alpha=0.25)
